@@ -1,0 +1,38 @@
+body {
+    background: url("hatter.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+p {
+    text-align: justify;
+}
+
+#keret {
+    box-sizing: border-box;
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.ritka {
+    letter-spacing: 4px;
+}
+
+#kep {
+    float: right;
+    margin: 30px;
+    border: 3px solid;
+}
+
+ul {
+    font-weight: bold;
+    font-style: italic;
+    list-style-type: square;
+}
+
+input[type="number"] {
+    width: 40px;
+    color: forestgreen;
+    font-size: 18px;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sárgatúró</title>
+    <link rel="stylesheet" href="turo.css">
+    <script src="turo.js" defer></script>
+</head>
+<body>
+    <div id="keret">
+        <h1 class="ritka">Sárgatúró</h1>
+
+        <h2 class="ritka">Eredete</h2>
+        <p>
+            A sárgatúró egy erősen a húsvéti hagyományokhoz kötődő étel, amelyet főként
+            Magyarország keleti és északkeleti vidékein készítenek.
+            Hagyományosan a húsvéti sonka és a kalács mellé kerül az ünnepi asztalra.
+            <a href="https://hu.wikipedia.org/wiki/S%C3%A1rgat%C3%BAr%C3%B3" target="_blank" rel="noopener noreferrer">
+                <img id="kep" src="edes-sargaturo.jpg" alt="Sárgatúró húsvéti díszítéssel" title="Sárgatúró húsvéti díszítéssel">
+            </a>
+        </p>
+        <p>
+            A tejből, tojásból és cukorból készülő, édeskés étel nevét a jellegzetes
+            sárga színéről kapta. Elkészítése egyszerű, mégis türelmet igényel:
+            a tojásos tejet lassan kell melegíteni, amíg a túró és a savó különválik.
+        </p>
+
+        <h2 class="ritka">A sárgatúró receptje (1 személyre)</h2>
+        <p>
+            Adja meg, hány személyre készíti:
+            <input id="szemelyek" type="number" min="1" step="1" value="1" oninput="hozzavalokFrissitese()">
+        </p>
+
+        <h3 class="ritka">Hozzávalók</h3>
+        <ul>
+            <li><span id="tej">0.2</span> liter tej</li>
+            <li><span id="tojas">2</span> darab tojás</li>
+            <li><span id="cukor">1</span> evőkanál kristálycukor</li>
+        </ul>
+
+        <h3 class="ritka">Elkészítés</h3>
+        <ol>
+            <li>A tejet öntse egy lábasba, majd adja hozzá a kristálycukrot.</li>
+            <li>A tojásokat enyhén verje fel, és keverje a tejhez.</li>
+            <li>Alacsony lángon, folyamatos keverés mellett melegítse, amíg a keverék túrósodni kezd, és a savó különválik.</li>
+            <li>Öntse a masszát egy tiszta, sűrű szövésű ruhába, majd kösse össze a ruha széleit.</li>
+            <li>Függessze fel, és hagyja lecsepegni, majd kihűlni. Tálalás előtt tegye hűtőbe.</li>
+        </ol>
+    </div>
+
+</body>
+</html>
